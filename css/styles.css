@@ -4986,3 +4986,31 @@ td:last-child {
         line-height: var(--vspace-0_75);
     }
 }
+
+
+
+
+/* ------------------------------------------------------------------- 
+ * Weg na feestdagen
+ * ------------------------------------------------------------------- */
+
+.intro-header__notice {
+    display: inline-block;
+    margin-top: var(--vspace-1);
+    margin-bottom: 0;
+    padding: 0.8rem 1.6rem;
+    background-color: var(--color-pure-white);
+    color: var(--color-bg);
+    font-family: var(--type-body);
+    font-weight: 600;
+    font-size: var(--text-md);
+    line-height: 1.3;
+    border-radius: var(--radius-sm);
+}
+
+@media screen and (max-width: 600px) {
+    .intro-header__notice {
+        font-size: var(--text-base);
+        padding: 0.7rem 1.2rem;
+    }
+}
